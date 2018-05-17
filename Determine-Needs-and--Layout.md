@@ -1,4 +1,4 @@
-So there is a BUNCH of info to take in from the [Rubric](.
+So there is a BUNCH of info to take in from the [Rubric](https://github.com/terribedore/gwg-r2-fend-project1-portfolio/blob/master/Rubric.pdf).
 
 The page at minimum includes all of the following:
 
