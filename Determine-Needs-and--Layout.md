@@ -26,4 +26,13 @@ All content is responsive and displays on all display sizes. This includes:
 * Mobile: Google Nexus 5
 * Tablet: Apple iPad
 
-*_An image's associated title and text renders next to the image in all viewport sizes._*
+_*_An image's associated title and text renders next to the image in all viewport sizes._*_
+
+## Provide All Content
+All content is rendered on all three devices. No content should be hidden on mobile devices.
+
+## Viewport meta Tag
+Viewport meta tag is included in HTML. (i.e. <meta name=”viewport” …)
+
+## Responsive Images
+If a CSS framework is used, classes provided by the CSS framework are used to make images responsive, otherwise media-queries are used to ensure responsiveness of images.
